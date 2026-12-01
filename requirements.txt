@@ -1,0 +1,4 @@
+# Pinned to the versions used for the recorded run (local: Python 3.9.6;
+# Modal container: Python 3.11). Both run the authors' code unmodified.
+numpy==2.0.2
+matplotlib==3.9.2

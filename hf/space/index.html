@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reproduction: Table 6, arXiv:2508.18741 — VERIFIED</title>
+<style>
+  :root { --ink:#0b0b0b; --muted:#52514e; --line:#e4e3df; --ok:#1b7f5a; --bg:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  main { max-width:920px; margin:0 auto; padding:56px 24px 80px; }
+  h1 { font-size:1.9rem; line-height:1.2; margin:0 0 .4rem; letter-spacing:-.02em; }
+  h2 { font-size:1.05rem; margin:2.6rem 0 .8rem; letter-spacing:-.01em; }
+  .sub { color:var(--muted); margin:0 0 1.6rem; }
+  .verdict { display:inline-block; padding:.35rem .8rem; border-radius:999px;
+             background:#eaf6f0; color:var(--ok); font-weight:700; font-size:.9rem;
+             border:1px solid #cfe8dd; }
+  blockquote { margin:1.2rem 0; padding:.9rem 1.1rem; border-left:3px solid var(--line);
+               background:#faf9f7; color:#26262a; }
+  table { border-collapse:collapse; width:100%; font-size:.92rem; margin:.6rem 0 0; }
+  th, td { text-align:left; padding:.5rem .6rem; border-bottom:1px solid var(--line); }
+  th { font-weight:600; color:var(--muted); font-size:.82rem; text-transform:uppercase;
+       letter-spacing:.04em; }
+  td.num { font-variant-numeric:tabular-nums; }
+  .ok { color:var(--ok); font-weight:700; }
+  code { font:.88em ui-monospace,SFMono-Regular,Menlo,monospace; background:#f4f3f0;
+         padding:.1em .35em; border-radius:4px; }
+  img { max-width:100%; height:auto; border:1px solid var(--line); border-radius:8px;
+        margin:.4rem 0 0; }
+  .note { color:var(--muted); font-size:.9rem; }
+  footer { margin-top:3rem; padding-top:1.2rem; border-top:1px solid var(--line);
+           color:var(--muted); font-size:.88rem; }
+  a { color:#1a5fb4; }
+</style>
+</head>
+<body>
+<main>
+  <span class="verdict">VERIFIED</span>
+  <h1>Statistical complexity of soft Bellman residual minimization</h1>
+  <p class="sub">Reproduction of <strong>Table 6, p.&nbsp;28</strong> of
+    <a href="https://arxiv.org/abs/2508.18741">arXiv:2508.18741</a> (NeurIPS 2026).
+    Author code pinned at <code>9694ceb</code>. CPU-only, one <code>cpu=2</code> container.</p>
+
+  <h2>Claim</h2>
+  <blockquote>On the 5-state, 3-action soft MDP with i.i.d. data and width-16 networks,
+    excess population MSBE decays as n<sup>−1</sup>: fitted log-log slope over
+    n&nbsp;=&nbsp;200…6400 is −1.00, 95% bootstrap CI [−1.05, −0.95]; n&nbsp;×&nbsp;excess
+    MSBE stays in [0.385, 0.443]; every width/data regime has a slope interval
+    excluding −½.</blockquote>
+
+  <h2>Paper vs measured</h2>
+  <table>
+    <thead><tr><th>quantity</th><th>unit</th><th>paper</th><th>measured</th><th></th></tr></thead>
+    <tbody>
+      <tr><td>fitted log-log slope of excess MSBE</td><td>log-log exponent</td>
+          <td class="num">−1.00</td><td class="num">−1.001</td><td class="ok">✓</td></tr>
+      <tr><td>95% bootstrap CI of that slope</td><td>log-log exponent</td>
+          <td class="num">[−1.05, −0.95]</td><td class="num">[−1.048, −0.954]</td><td class="ok">✓</td></tr>
+      <tr><td>n × excess MSBE, minimum</td><td>dimensionless</td>
+          <td class="num">0.385</td><td class="num">0.385</td><td class="ok">✓</td></tr>
+      <tr><td>n × excess MSBE, maximum</td><td>dimensionless</td>
+          <td class="num">0.443</td><td class="num">0.443</td><td class="ok">✓</td></tr>
+      <tr><td>regimes whose CI excludes −½</td><td>count</td>
+          <td class="num">all</td><td class="num">4 of 4</td><td class="ok">✓</td></tr>
+    </tbody>
+  </table>
+
+  <h2>All regimes, n ≥ 200</h2>
+  <table>
+    <thead><tr><th>data</th><th>width</th><th>slope</th><th>95% CI</th><th>excludes −½</th></tr></thead>
+    <tbody>
+      <tr><td>i.i.d.</td><td class="num">8</td><td class="num">−0.965</td>
+          <td class="num">[−1.010, −0.921]</td><td class="ok">yes</td></tr>
+      <tr><td>i.i.d.</td><td class="num">16</td><td class="num">−1.001</td>
+          <td class="num">[−1.048, −0.954]</td><td class="ok">yes</td></tr>
+      <tr><td>i.i.d.</td><td class="num">32</td><td class="num">−1.007</td>
+          <td class="num">[−1.042, −0.972]</td><td class="ok">yes</td></tr>
+      <tr><td>single trajectory</td><td class="num">16</td><td class="num">−0.989</td>
+          <td class="num">[−1.033, −0.944]</td><td class="ok">yes</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Excess population MSBE vs n</h2>
+  <img src="stability_vs_n.png" alt="Excess population MSBE versus n for widths 8, 16, 32 and a single-trajectory variant, with n^-1 and n^-1/2 guides.">
+
+  <h2>What this cannot establish</h2>
+  <p class="note">The pipeline is deterministic, so re-running it reproduces the authors'
+    committed numbers (max relative deviation 2.2×10<sup>−12</sup>, BLAS noise). That
+    verifies the table is what the pinned code produces; it is not independent statistical
+    evidence. Under three fresh seeds the slope stays in [−1.00, −0.96] and never
+    approaches −½, but the exact CI endpoints and the n×MSBE band shift slightly outside
+    the claimed range for one seed — expected for a single-seed 50-repetition bootstrap.</p>
+
+  <h2>Compute</h2>
+  <p class="note">Canonical run: 1 CPU container, 2 physical cores, 4&nbsp;GiB, no GPU,
+    <strong>4982&nbsp;s</strong> wall, <strong>$0.180</strong> billed. Including two failed
+    attempts and four smoke tests, the paper cost <strong>$0.276</strong> total.</p>
+
+  <footer>
+    Code and full results: <a href="https://github.com/jomasego/repro-2508.18741">github.com/jomasego/repro-2508.18741</a><br>
+    Agent trace: <a href="https://huggingface.co/datasets/jomasego/repro-2508.18741-trace">jomasego/repro-2508.18741-trace</a><br>
+    Every number here is produced by <code>./reproduce.sh</code>; nothing was edited by hand.
+  </footer>
+</main>
+</body>
+</html>

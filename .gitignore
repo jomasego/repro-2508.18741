@@ -1,0 +1,10 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Modal local config must never be committed
+.modal.toml
+.modal/
+
+# OS cruft
+.DS_Store

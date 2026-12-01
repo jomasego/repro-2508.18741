@@ -1,0 +1,15 @@
+The files in `upstream/` are the authors' own code for
+"Statistical Complexity of Soft Bellman Residual Minimization" (arXiv:2508.18741),
+copied verbatim from
+
+    https://github.com/jajajang/soft-brm-stability
+    commit 9694ceb6a0213187a74880d7ace3773975bb3f95
+
+They are included unmodified so that this reproduction is self-contained and does not
+depend on the upstream repository staying available. All credit for the experiment
+design, implementation and results belongs to the authors.
+
+The upstream repository carries no license file at that commit. These files are
+redistributed here solely to reproduce the published claim, and no license is granted
+or implied beyond whatever the authors' own terms allow. If you are an author and want
+this removed or re-licensed, open an issue on this repository.

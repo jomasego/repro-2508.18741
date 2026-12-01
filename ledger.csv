@@ -1,0 +1,7 @@
+app,purpose,wall_s,cores_measured,cpu_usd,mem_usd,egress_usd,total_usd,canonical
+ap-D8ojSQv7B48jD0Zur9X7vf,"CANONICAL: deployed app, submitted via spawn()",4982.4,2.069610525232023,0.13508232,0.04514766,0.0,0.18022997,True
+ap-zVjmTk0y4m14l5eytXICmp,"attempt 1: full run, killed by client DNS failure",2133,2.025149683454834,0.05658734,0.01891563,0.0,0.07550296,False
+ap-6vugi2nOMaIvAkE8bkmCqB,"attempt 2: --detach run, cancelled mid-flight",438,2.0218097528669525,0.01160074,0.00384,0.0,0.01544074,False
+ap-jh3OiPOVJfOCfgueGbMNu1,smoke: volume + streaming validation,73,1.739286834675311,0.00166328,0.00056105,0.0,0.00222433,False
+ap-KKdmKyGopDXlF0RW6PmbAY,smoke: first end-to-end check of the runner,,,0.00142331,0.00048,0.0,0.00190331,False
+ap-WZSwfhF12zcVNWTujLZsTW,smoke: startup check after fixing the mount path,,,0.00021723,2.444e-05,5.83e-06,0.00024751,False

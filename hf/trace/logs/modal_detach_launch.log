@@ -1,0 +1,65 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/jomasego/main/ap-6vugi2nOMaIvAkE8bkmCqB
+✓ Created objects.
+├── 🔨 Created mount 
+│   /private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508
+│   .18741/modal_app.py
+├── 🔨 Created mount 
+│   /private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508
+│   .18741/upstream
+├── 🔨 Created mount claim.py
+└── 🔨 Created function reproduce.
+$ /usr/local/bin/python /work/upstream/brm_stability.py --widths 8 16 32 --data iid --procs 2 --out results_iid.jsonl
+gradient check (max rel. error): 1.1854022783205701e-09
+[modal-client] 2026-12-01T19:23:13+0000 Received a cancellation signal while processing input ('in-01M8SGMHATS5XYB99YHJXMHKSX:1796152640858-0',)
+[modal-client] 2026-12-01T19:23:13+0000 Successfully canceled input ('in-01M8SGMHATS5XYB99YHJXMHKSX:1796152640858-0',)
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508 │
+│ .18741/modal_app.py:130 in main                                              │
+│                                                                              │
+│   129 │   t0 = time.time()                                                   │
+│ ❱ 130 │   res = reproduce.remote(smoke=smoke)                                │
+│   131 │   print(res["analyze_log"])                                          │
+│                                                                              │
+│ /Users/jomasego/Library/Application                                          │
+│ Support/pipx/venvs/modal/lib/python3.14/site-packages/modal/_object.py:45 in │
+│ wrapped                                                                      │
+│                                                                              │
+│    44 │   │   await self.hydrate()                                           │
+│ ❱  45 │   │   return await method(self, *args, **kwargs)                     │
+│    46                                                                        │
+│                                                                              │
+│ /Users/jomasego/Library/Application                                          │
+│ Support/pipx/venvs/modal/lib/python3.14/site-packages/modal/_functions.py:17 │
+│ 57 in remote                                                                 │
+│                                                                              │
+│   1756 │   │                                                                 │
+│ ❱ 1757 │   │   return await self._call_function(args, kwargs)                │
+│   1758                                                                       │
+│                                                                              │
+│ /Users/jomasego/Library/Application                                          │
+│ Support/pipx/venvs/modal/lib/python3.14/site-packages/modal/_functions.py:16 │
+│ 95 in _call_function                                                         │
+│                                                                              │
+│   1694 │   │                                                                 │
+│ ❱ 1695 │   │   return await invocation.run_function()                        │
+│   1696                                                                       │
+│                                                                              │
+│ /Users/jomasego/Library/Application                                          │
+│ Support/pipx/venvs/modal/lib/python3.14/site-packages/modal/_functions.py:47 │
+│ 6 in run_function                                                            │
+│                                                                              │
+│    475 │   │   │   if await_response.output.result.status in TERMINAL_STATUS │
+│ ❱  476 │   │   │   │   return await _process_result(                         │
+│    477 │   │   │   │   │   await_response.output.result, await_response.outp │
+│                                                                              │
+│ /Users/jomasego/Library/Application                                          │
+│ Support/pipx/venvs/modal/lib/python3.14/site-packages/modal/_utils/function_ │
+│ utils.py:550 in _process_result                                              │
+│                                                                              │
+│   549 │   │                                                                  │
+│ ❱ 550 │   │   raise RemoteError(result.exception)                            │
+│   551                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+RemoteError: Function call was cancelled by user or a failure.

@@ -1,0 +1,192 @@
+gradient check (max rel. error): 1.1854022783205701e-09
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:204: RuntimeWarning: divide by zero encountered in matmul
+  g["U1"] += np.matmul(dpre_z.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:204: RuntimeWarning: overflow encountered in matmul
+  g["U1"] += np.matmul(dpre_z.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:204: RuntimeWarning: invalid value encountered in matmul
+  g["U1"] += np.matmul(dpre_z.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:204: RuntimeWarning: divide by zero encountered in matmul
+  g["U1"] += np.matmul(dpre_z.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:204: RuntimeWarning: overflow encountered in matmul
+  g["U1"] += np.matmul(dpre_z.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:204: RuntimeWarning: invalid value encountered in matmul
+  g["U1"] += np.matmul(dpre_z.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:204: RuntimeWarning: divide by zero encountered in matmul
+  g["U1"] += np.matmul(dpre_z.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:204: RuntimeWarning: overflow encountered in matmul
+  g["U1"] += np.matmul(dpre_z.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:204: RuntimeWarning: invalid value encountered in matmul
+  g["U1"] += np.matmul(dpre_z.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:204: RuntimeWarning: divide by zero encountered in matmul
+  g["U1"] += np.matmul(dpre_z.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:204: RuntimeWarning: overflow encountered in matmul
+  g["U1"] += np.matmul(dpre_z.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:204: RuntimeWarning: invalid value encountered in matmul
+  g["U1"] += np.matmul(dpre_z.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:102: RuntimeWarning: overflow encountered in exp
+  return 1.0 / (1.0 + np.exp(-x))
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:184: RuntimeWarning: overflow encountered in square
+  f = delta ** 2 - beta ** 2 * resid ** 2
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:184: RuntimeWarning: invalid value encountered in subtract
+  f = delta ** 2 - beta ** 2 * resid ** 2
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:149: RuntimeWarning: overflow encountered in matmul
+  dh = np.matmul(dq, p["W2"])
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:150: RuntimeWarning: invalid value encountered in multiply
+  dpre = dh * dact(pre, kind) / np.sqrt(p["W1"].shape[1])
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:201: RuntimeWarning: overflow encountered in multiply
+  dg = dzeta[..., None] * p["u2"][:, None, :]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:202: RuntimeWarning: invalid value encountered in multiply
+  dpre_z = dg * dact(pre_z, kind) / np.sqrt(p["U1"].shape[1])
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:94: RuntimeWarning: invalid value encountered in logaddexp
+  return np.logaddexp(0.0, x)
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:142: RuntimeWarning: overflow encountered in matmul
+  q = np.matmul(h, p["W2"].transpose(0, 2, 1)) + p["b2"][:, None, :]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:170: RuntimeWarning: invalid value encountered in subtract
+  ez = np.exp(z - zmax)
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:178: RuntimeWarning: overflow encountered in matmul
+  zeta = np.matmul(g_z, p["u2"][:, :, None])[..., 0] + p["c2"][:, None]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:178: RuntimeWarning: divide by zero encountered in matmul
+  zeta = np.matmul(g_z, p["u2"][:, :, None])[..., 0] + p["c2"][:, None]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:178: RuntimeWarning: invalid value encountered in matmul
+  zeta = np.matmul(g_z, p["u2"][:, :, None])[..., 0] + p["c2"][:, None]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:147: RuntimeWarning: divide by zero encountered in matmul
+  g["W2"] += np.matmul(dq.transpose(0, 2, 1), h) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:147: RuntimeWarning: overflow encountered in matmul
+  g["W2"] += np.matmul(dq.transpose(0, 2, 1), h) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:147: RuntimeWarning: invalid value encountered in matmul
+  g["W2"] += np.matmul(dq.transpose(0, 2, 1), h) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:149: RuntimeWarning: divide by zero encountered in matmul
+  dh = np.matmul(dq, p["W2"])
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:149: RuntimeWarning: invalid value encountered in matmul
+  dh = np.matmul(dq, p["W2"])
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:152: RuntimeWarning: divide by zero encountered in matmul
+  g["W1"] += np.matmul(dpre.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:152: RuntimeWarning: overflow encountered in matmul
+  g["W1"] += np.matmul(dpre.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:152: RuntimeWarning: invalid value encountered in matmul
+  g["W1"] += np.matmul(dpre.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:199: RuntimeWarning: divide by zero encountered in matmul
+  g["u2"] += np.matmul(dzeta[:, None, :], g_z)[:, 0, :] / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:199: RuntimeWarning: overflow encountered in matmul
+  g["u2"] += np.matmul(dzeta[:, None, :], g_z)[:, 0, :] / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:199: RuntimeWarning: invalid value encountered in matmul
+  g["u2"] += np.matmul(dzeta[:, None, :], g_z)[:, 0, :] / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:142: RuntimeWarning: divide by zero encountered in matmul
+  q = np.matmul(h, p["W2"].transpose(0, 2, 1)) + p["b2"][:, None, :]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:142: RuntimeWarning: overflow encountered in matmul
+  q = np.matmul(h, p["W2"].transpose(0, 2, 1)) + p["b2"][:, None, :]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:142: RuntimeWarning: invalid value encountered in matmul
+  q = np.matmul(h, p["W2"].transpose(0, 2, 1)) + p["b2"][:, None, :]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:142: RuntimeWarning: divide by zero encountered in matmul
+  q = np.matmul(h, p["W2"].transpose(0, 2, 1)) + p["b2"][:, None, :]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:142: RuntimeWarning: overflow encountered in matmul
+  q = np.matmul(h, p["W2"].transpose(0, 2, 1)) + p["b2"][:, None, :]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:142: RuntimeWarning: invalid value encountered in matmul
+  q = np.matmul(h, p["W2"].transpose(0, 2, 1)) + p["b2"][:, None, :]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:178: RuntimeWarning: divide by zero encountered in matmul
+  zeta = np.matmul(g_z, p["u2"][:, :, None])[..., 0] + p["c2"][:, None]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:178: RuntimeWarning: overflow encountered in matmul
+  zeta = np.matmul(g_z, p["u2"][:, :, None])[..., 0] + p["c2"][:, None]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:178: RuntimeWarning: invalid value encountered in matmul
+  zeta = np.matmul(g_z, p["u2"][:, :, None])[..., 0] + p["c2"][:, None]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:178: RuntimeWarning: divide by zero encountered in matmul
+  zeta = np.matmul(g_z, p["u2"][:, :, None])[..., 0] + p["c2"][:, None]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:178: RuntimeWarning: overflow encountered in matmul
+  zeta = np.matmul(g_z, p["u2"][:, :, None])[..., 0] + p["c2"][:, None]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:178: RuntimeWarning: invalid value encountered in matmul
+  zeta = np.matmul(g_z, p["u2"][:, :, None])[..., 0] + p["c2"][:, None]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:147: RuntimeWarning: divide by zero encountered in matmul
+  g["W2"] += np.matmul(dq.transpose(0, 2, 1), h) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:147: RuntimeWarning: overflow encountered in matmul
+  g["W2"] += np.matmul(dq.transpose(0, 2, 1), h) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:147: RuntimeWarning: invalid value encountered in matmul
+  g["W2"] += np.matmul(dq.transpose(0, 2, 1), h) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:147: RuntimeWarning: divide by zero encountered in matmul
+  g["W2"] += np.matmul(dq.transpose(0, 2, 1), h) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:147: RuntimeWarning: overflow encountered in matmul
+  g["W2"] += np.matmul(dq.transpose(0, 2, 1), h) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:147: RuntimeWarning: invalid value encountered in matmul
+  g["W2"] += np.matmul(dq.transpose(0, 2, 1), h) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:149: RuntimeWarning: divide by zero encountered in matmul
+  dh = np.matmul(dq, p["W2"])
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:149: RuntimeWarning: overflow encountered in matmul
+  dh = np.matmul(dq, p["W2"])
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:149: RuntimeWarning: invalid value encountered in matmul
+  dh = np.matmul(dq, p["W2"])
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:149: RuntimeWarning: divide by zero encountered in matmul
+  dh = np.matmul(dq, p["W2"])
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:149: RuntimeWarning: overflow encountered in matmul
+  dh = np.matmul(dq, p["W2"])
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:149: RuntimeWarning: invalid value encountered in matmul
+  dh = np.matmul(dq, p["W2"])
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:152: RuntimeWarning: divide by zero encountered in matmul
+  g["W1"] += np.matmul(dpre.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:152: RuntimeWarning: overflow encountered in matmul
+  g["W1"] += np.matmul(dpre.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:152: RuntimeWarning: invalid value encountered in matmul
+  g["W1"] += np.matmul(dpre.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:199: RuntimeWarning: divide by zero encountered in matmul
+  g["u2"] += np.matmul(dzeta[:, None, :], g_z)[:, 0, :] / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:199: RuntimeWarning: overflow encountered in matmul
+  g["u2"] += np.matmul(dzeta[:, None, :], g_z)[:, 0, :] / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:199: RuntimeWarning: invalid value encountered in matmul
+  g["u2"] += np.matmul(dzeta[:, None, :], g_z)[:, 0, :] / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:152: RuntimeWarning: divide by zero encountered in matmul
+  g["W1"] += np.matmul(dpre.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:152: RuntimeWarning: overflow encountered in matmul
+  g["W1"] += np.matmul(dpre.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:152: RuntimeWarning: invalid value encountered in matmul
+  g["W1"] += np.matmul(dpre.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:199: RuntimeWarning: divide by zero encountered in matmul
+  g["u2"] += np.matmul(dzeta[:, None, :], g_z)[:, 0, :] / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:199: RuntimeWarning: overflow encountered in matmul
+  g["u2"] += np.matmul(dzeta[:, None, :], g_z)[:, 0, :] / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:199: RuntimeWarning: invalid value encountered in matmul
+  g["u2"] += np.matmul(dzeta[:, None, :], g_z)[:, 0, :] / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:142: RuntimeWarning: divide by zero encountered in matmul
+  q = np.matmul(h, p["W2"].transpose(0, 2, 1)) + p["b2"][:, None, :]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:142: RuntimeWarning: overflow encountered in matmul
+  q = np.matmul(h, p["W2"].transpose(0, 2, 1)) + p["b2"][:, None, :]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:142: RuntimeWarning: invalid value encountered in matmul
+  q = np.matmul(h, p["W2"].transpose(0, 2, 1)) + p["b2"][:, None, :]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:178: RuntimeWarning: divide by zero encountered in matmul
+  zeta = np.matmul(g_z, p["u2"][:, :, None])[..., 0] + p["c2"][:, None]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:178: RuntimeWarning: overflow encountered in matmul
+  zeta = np.matmul(g_z, p["u2"][:, :, None])[..., 0] + p["c2"][:, None]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:178: RuntimeWarning: invalid value encountered in matmul
+  zeta = np.matmul(g_z, p["u2"][:, :, None])[..., 0] + p["c2"][:, None]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:147: RuntimeWarning: divide by zero encountered in matmul
+  g["W2"] += np.matmul(dq.transpose(0, 2, 1), h) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:147: RuntimeWarning: overflow encountered in matmul
+  g["W2"] += np.matmul(dq.transpose(0, 2, 1), h) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:147: RuntimeWarning: invalid value encountered in matmul
+  g["W2"] += np.matmul(dq.transpose(0, 2, 1), h) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:149: RuntimeWarning: divide by zero encountered in matmul
+  dh = np.matmul(dq, p["W2"])
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:149: RuntimeWarning: overflow encountered in matmul
+  dh = np.matmul(dq, p["W2"])
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:149: RuntimeWarning: invalid value encountered in matmul
+  dh = np.matmul(dq, p["W2"])
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:152: RuntimeWarning: divide by zero encountered in matmul
+  g["W1"] += np.matmul(dpre.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:152: RuntimeWarning: overflow encountered in matmul
+  g["W1"] += np.matmul(dpre.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:152: RuntimeWarning: invalid value encountered in matmul
+  g["W1"] += np.matmul(dpre.transpose(0, 2, 1), onehot) / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:199: RuntimeWarning: divide by zero encountered in matmul
+  g["u2"] += np.matmul(dzeta[:, None, :], g_z)[:, 0, :] / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:199: RuntimeWarning: overflow encountered in matmul
+  g["u2"] += np.matmul(dzeta[:, None, :], g_z)[:, 0, :] / B
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:199: RuntimeWarning: invalid value encountered in matmul
+  g["u2"] += np.matmul(dzeta[:, None, :], g_z)[:, 0, :] / B
+H= 16 n=  100 data=iid  eps_w=nan eps_q=nan msbe=nan oracle=4.927e-03 (133s)
+H= 16 n=  200 data=iid  eps_w=3.921e-02 eps_q=1.184e-02 msbe=2.280e-03 oracle=2.260e-03 (134s)
+H= 16 n=  400 data=iid  eps_w=1.737e-02 eps_q=5.585e-03 msbe=1.038e-03 oracle=1.035e-03 (135s)
+H= 16 n=  800 data=iid  eps_w=9.307e-03 eps_q=2.928e-03 msbe=5.041e-04 oracle=5.003e-04 (138s)
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:142: RuntimeWarning: divide by zero encountered in matmul
+  q = np.matmul(h, p["W2"].transpose(0, 2, 1)) + p["b2"][:, None, :]
+/private/var/folders/11/3wm066fn49g0hkx1gf8m5jc40000gn/T/opencode/repro-2508.18741/upstream/brm_stability.py:142: RuntimeWarning: invalid value encountered in matmul
+  q = np.matmul(h, p["W2"].transpose(0, 2, 1)) + p["b2"][:, None, :]
+H= 16 n= 1600 data=iid  eps_w=4.576e-03 eps_q=1.475e-03 msbe=2.529e-04 oracle=2.456e-04 (139s)
+H= 16 n= 3200 data=iid  eps_w=2.320e-03 eps_q=7.407e-04 msbe=1.464e-04 oracle=1.336e-04 (139s)
+H= 16 n= 6400 data=iid  eps_w=1.037e-03 eps_q=3.211e-04 msbe=7.088e-05 oracle=5.687e-05 (141s)
