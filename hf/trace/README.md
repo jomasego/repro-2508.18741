@@ -20,7 +20,7 @@ including the failures, not just the final run.
 exclude −½.
 
 * Code and results: <https://github.com/jomasego/repro-2508.18741>
-* Rendered result: <https://huggingface.co/spaces/jomasego/repro-2508.18741>
+* Rendered result: <https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-repro-2508.18741-jomasego>
 
 ## What is here
 
@@ -52,5 +52,5 @@ exclude −½.
 
 ```
 jomasego (2026). Agent trace: reproduction of arXiv:2508.18741 Table 6.
-Hugging Face dataset. https://huggingface.co/datasets/jomasego/repro-2508.18741-trace
+Hugging Face dataset. https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/neurips26-repro-2508.18741-trace
 ```

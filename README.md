@@ -160,8 +160,11 @@ verdict.
 | `TRACE.md` | Agent trace: every step, including failures |
 | `requirements.txt` | Pinned dependencies |
 
-A Hugging Face Space renders the result, and the full agent trace is published as a
-public dataset: see `hf/` in this repository.
+A Hugging Face Space renders the result
+(<https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-repro-2508.18741-jomasego>),
+and the full agent trace is published as a public dataset
+(<https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/neurips26-repro-2508.18741-trace>);
+copies are in `hf/` here.
 
 ## Provenance and changes
 
